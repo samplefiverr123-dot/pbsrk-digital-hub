@@ -32,14 +32,6 @@ const Blog = () => (
           description: DESC,
           url: `${SITE}/blog`,
           author: { "@type": "Person", name: "PBSRK", url: `${SITE}/` },
-          blogPost: faqArticles.map((a) => ({
-            "@type": "BlogPosting",
-            headline: a.title,
-            description: a.description,
-            image: `${SITE}${a.cover}`,
-            url: `${SITE}/answers/${a.slug}`,
-            author: { "@type": "Person", name: "PBSRK" },
-          })),
         })}
       </script>
     </Helmet>

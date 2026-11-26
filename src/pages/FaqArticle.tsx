@@ -22,14 +22,6 @@ const FaqArticle = () => {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article",
-        headline: article.title,
-        description: article.description,
-        mainEntityOfPage: url,
-        author: { "@type": "Person", name: "PBSRK", url: `${SITE}/` },
-        publisher: { "@type": "Person", name: "PBSRK", url: `${SITE}/` },
-      },
-      {
         "@type": "FAQPage",
         mainEntity: [
           {

@@ -31,11 +31,6 @@ const Answers = () => (
           name: TITLE,
           description: DESC,
           url: `${SITE}/answers`,
-          hasPart: faqArticles.map((a) => ({
-            "@type": "Article",
-            headline: a.title,
-            url: `${SITE}/answers/${a.slug}`,
-          })),
         })}
       </script>
     </Helmet>
