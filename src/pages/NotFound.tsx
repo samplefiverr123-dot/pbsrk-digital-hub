@@ -14,11 +14,12 @@ const NotFound = () => {
       <Helmet>
         <title>Page Not Found | PBSRK</title>
         <meta name="description" content="The page you are looking for doesn't exist. Head back to PBSRK's homepage for AI-powered websites, apps, ads, and automation." />
-        <link rel="canonical" href={`https://hustlebharat.lovable.app${location.pathname}`} />
+        <link rel="canonical" href={`https://husltebharat.dpdns.org${location.pathname}`} />
         <meta property="og:title" content="Page Not Found | PBSRK" />
         <meta property="og:description" content="The page you are looking for doesn't exist. Head back to PBSRK's homepage for AI-powered websites, apps, ads, and automation." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content={`https://hustlebharat.lovable.app${location.pathname}`} />
+        <meta property="og:url" content={`https://husltebharat.dpdns.org${location.pathname}`} />
+        <meta name="twitter:url" content={`https://husltebharat.dpdns.org${location.pathname}`} />
         <meta name="twitter:title" content="Page Not Found | PBSRK" />
         <meta name="twitter:description" content="The page you are looking for doesn't exist. Head back to PBSRK's homepage for AI-powered websites, apps, ads, and automation." />
         <meta name="robots" content="noindex, follow" />

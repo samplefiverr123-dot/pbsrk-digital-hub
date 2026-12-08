@@ -1,7 +1,7 @@
 import { writeFileSync } from "fs";
 import { resolve } from "path";
 
-const BASE_URL = "https://hustlebharat.lovable.app";
+const BASE_URL = "https://husltebharat.dpdns.org";
 
 interface SitemapEntry {
   path: string;

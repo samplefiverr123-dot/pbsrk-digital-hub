@@ -15,7 +15,7 @@ import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { ScrollReveal } from "@/components/ScrollReveal";
 
-const SITE = "https://hustlebharat.lovable.app";
+const SITE = "https://husltebharat.dpdns.org";
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -34,6 +34,8 @@ const Index = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
       <link rel="canonical" href={`${SITE}/`} />
+      <meta property="og:url" content={`${SITE}/`} />
+      <meta name="twitter:url" content={`${SITE}/`} />
       <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
     </Helmet>
     <StatusTicker />

@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { faqArticles, getFaqArticle } from "@/data/faqArticles";
 import NotFound from "./NotFound";
 
-const SITE = "https://hustlebharat.lovable.app";
+const SITE = "https://husltebharat.dpdns.org";
 
 const FaqArticle = () => {
   const { slug } = useParams();
@@ -53,6 +53,7 @@ const FaqArticle = () => {
         <meta property="og:title" content={article.title} />
         <meta property="og:description" content={article.description} />
         <meta property="og:url" content={url} />
+        <meta name="twitter:url" content={url} />
         <meta name="twitter:title" content={article.title} />
         <meta name="twitter:description" content={article.description} />
         <meta property="og:image" content={`${SITE}${article.cover}`} />

@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { faqArticles } from "@/data/faqArticles";
 
-const SITE = "https://hustlebharat.lovable.app";
+const SITE = "https://husltebharat.dpdns.org";
 const TITLE = "Answers & Guides | PBSRK — AI Freelancer in Yanam";
 const DESC =
   "Detailed answers on working with an AI freelancer: services, project timelines, international clients, revisions, support and how to get started.";
@@ -22,6 +22,7 @@ const Answers = () => (
       <meta property="og:title" content={TITLE} />
       <meta property="og:description" content={DESC} />
       <meta property="og:url" content={`${SITE}/answers`} />
+      <meta name="twitter:url" content={`${SITE}/answers`} />
       <meta name="twitter:title" content={TITLE} />
       <meta name="twitter:description" content={DESC} />
       <script type="application/ld+json">

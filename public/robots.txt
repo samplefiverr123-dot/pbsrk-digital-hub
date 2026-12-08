@@ -1,4 +1,4 @@
-Sitemap: https://hustlebharat.lovable.app/sitemap.xml
+Sitemap: https://husltebharat.dpdns.org/sitemap.xml
 
 User-agent: Googlebot
 Allow: /
